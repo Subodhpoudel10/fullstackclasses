@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       
+       input:focus{
+        outline-color: green;
+       }
+       input[text]:focus{
+            color: green;
+            /* outline: none; */
+        }
+    </style>
+</head>
+<body>
+    <form action="./form.html" method="post">
+        <label for="name">Enter Your name:</label>
+        <input type="text" placeholder="Enter your name" id="name" name="name" >
+        <br><br>
+        <label for="number">Enter Your Number</label>
+        <input type="number" placeholder="enter the phone number" id="number" name="number" >
+        <br><br>
+        <label for="email">Email:</label>
+        <input type="email" placeholder="enter your email" name="email" >
+        <br><br>
+        <label for="gender">Gender:</label>
+        <input name="gender" type="radio" value="male"> Male:
+        <input name="gender" type="radio" value="female"> Female:
+        <input name="gender" type="radio" value="others"> Others:
+        <br><br><br>
+        <label for="Country">Country</label>
+        <select name="Country" id="">
+                <option value="" default ></option>
+                <option value="nepal">Nepal</option>
+                <option value="india">India</option>
+                <option value="usa">USA</option>
+                <option value="uae">UAE</option>
+                <option value="France">France</option>
+        </select>
+        <br><br>
+        <input type="checkbox" name="agreed" id="checkbox" value="1">
+        <label for="checkbox">I agreed!</label>
+        <br><br>
+        <button>Submit</button>
+        <input type="reset">
+        <input type="submit">
+    </form>
+</body>
+</html>
