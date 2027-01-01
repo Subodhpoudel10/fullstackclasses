@@ -1,0 +1,92 @@
+/* Pseudo Class
+A keyword added to a selector that specifies a special state of the selected elements. For example, :hover can be used to change the style of an element when the user hovers over it with a mouse.
+Hover pseudo-class is used to select elements when the user hovers over them. For example, to change the background color of a button when the user hovers over it, you would use the following CSS rule:
+button:hover {
+  background-color: lightgreen;
+  color: white;
+  cursor: pointer;
+}
+active pseudo-class is used to select elements when they are being activated by the user. For example, to change the background color of a button when it is being clicked, you would use the following CSS rule:
+button:active { 
+  background-color: darkgreen;
+  color: white;
+}       
+checked pseudo-class is used to select elements that are checked, such as checkboxes or radio buttons. For example, to change the background color of a checkbox when it is checked, you would use the following CSS rule:
+input[type="checkbox"]:checked {
+  background-color: lightblue;
+  color: white;
+}
+nth-of-type pseudo-class is used to select elements based on their position in a parent element. For example, to select every second <li> element in a list, you would use the following CSS rule:
+li:nth-of-type(2n) {   
+  background-color: lightgray;
+  color: black;
+}    */
+
+
+/* input[type="text"]:focus {
+  border: 2px solid blue;
+  border-radius: 4px;
+  outline: none;
+}
+
+input[type="checkbox"]:checked {
+  background-color: lightblue;
+  color: white;
+  outline: 2px solid green;
+}
+input[type="checkbox"]:focus {
+  background-color: black;
+  color: white;
+} */
+
+button{
+    height: 50px;
+    width: 150px;
+    font-size: 18px;
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+    border-radius: 50px;
+    transition: all 0.5s ease-in-out;
+}
+
+button:hover{
+    background-color: white;
+    color: black;
+    border: 3px solid black;
+    transform: scale(1.1);
+    box-shadow: 10px 10px 10px black;
+}
+
+button:active{
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+    transform: translateX(10px);
+    box-shadow: none;
+}
+
+p:hover{
+    color: red;
+    font-size: 20px;
+    font-weight: bold;
+}
+p:active{
+    color: blue;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+input[type="radio"]:checked + label{
+   color: green;
+   font-weight: bold;
+}
+
+.post:nth-of-type(4){
+    background-color: lightgray;
+    color: black;
+}
+
+
+
+

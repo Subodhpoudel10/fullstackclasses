@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>position CSS Property</title>
+    <!-- The postion CSS Property sets how an element is positioned in a document. The Top, right, bottom, and left properties determine the final location of postioned elenents.
+    Statics    Relative        Absolute         fixed -->
+    <!-- The top, right, bottom and left and z-index properties have no effect. -->
+
+    <style>
+        div{
+            width: 200px;
+            height: 200px;
+            background-color: green;
+            display: inline-block;
+            border: 2px solid black;
+            text-align: center;
+            margin: 40px;
+        }
+        #static{
+            position: static;
+            background-color: yellow;
+            top: 100px;
+            left: 100px;
+        }
+        #relative{
+            position: relative;
+            background-color: red;
+            top: 10px;
+            left:50px ;   
+        }
+        #absolute{
+            position: absolute;
+            background-color: blue;
+            top: 300px;
+            left: 500px;   
+            font-size: 50px;
+            color: white;
+        }
+        #fixed{
+            position: fixed;
+            height: 50px;
+            width: 90%;
+            top: 500px;
+            left: 0px;
+            background-color: bisque;
+            font-size: 50px;
+        }
+        #sticky{
+            position: sticky;
+            height: 50px;
+            width: 90%;
+            top: 0px;
+            background-color: bisque;
+            font-size: 50px;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="sticky">sticky</div>
+    <h2>Static Demo</h2>
+    <div></div>
+    <div id="static"></div>
+
+    <h2>Relative Demo</h2>
+    <div></div>
+    <div id="relative">Relative</div>
+
+    <h2>Absolute Demo</h2>
+    <div></div>
+    <div id="absolute">Absolute</div>
+
+    <h2>Fixed Demo</h2>
+    <div></div>
+    <div id="fixed">Fixed</div>
+
+</body>
+</html>

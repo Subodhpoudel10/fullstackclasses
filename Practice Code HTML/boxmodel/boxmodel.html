@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS</title>
+    <!-- <link rel="stylesheet" href="style.css" /> -->
+     <!--
+     inline vs block
+     takes up only necessary width              takes up the full-width available(whole block)
+     Don't start from new line                  start from the new lines
+     ---                                        ----------
+     ---
+     ---
+
+     Display -> its set the whether an element is treated as a block or inline element and the layout used for its children.
+     display: inline;
+     display: block;
+     display: inline-block; can use block properties and  also use inline
+
+      -->
+     <style>
+       /* div {
+        height: 200px;
+        width: 500px;
+        background-color: pink;
+        padding: 20px;
+        border: 2px solid black;
+        border-radius: 10px;
+        margin: 10px;
+       } */
+
+       h2{
+        display: inline;
+        background-color: red;
+       }
+       span{
+        /* display: ; */
+        /* background-color: #f0f8ff; */
+        height: 200px;
+        width: 400px;
+        padding: 20px;
+        margin: 30px;
+        border: 2px solid black;
+       }
+       p{
+        height: 200px;
+        width: 400px;
+        padding: 20px;
+        margin: 30px;
+        border: 2px solid black;
+       }
+       .div{
+        display: inline-block;
+        height: 200px;
+        width: 200px;
+        background-color: green;
+        margin: 10px;
+        border: 2px solid black;
+       }
+       .div3{
+        display: none;
+       }
+
+     </style>
+  </head>
+  <body>
+    <h1>Random Heading</h1>
+    <div>
+      Now is the winter of our discontent Made glorious summer by this sun of
+      York; And all the clouds that lour'd upon our house In the deep bosom of
+      the ocean buried. Now are our brows bound with victorious wreaths; Our
+      bruised arms hung up for monuments; Our stern alarums changed to merry
+      meetings, Our dreadful marches to delightful measures. Grim-visaged war
+      hath smooth'd his wrinkled front;
+    </div>
+    <div>
+      And now, instead of mounting barded steeds To fright the souls of fearful
+      adversaries, He capers nimbly in a lady's chamber To the lascivious
+      pleasing of a lute. But I, that am not shaped for sportive tricks, Nor
+      made to court an amorous looking-glass; I, that am rudely stamp'd, and
+      want love's majesty To strut before a wanton ambling nymph; I, that am
+      curtail'd of this fair proportion,
+    </div>
+    <button>Click me</button>
+
+    <!-- <h2>heading 1</h2>
+    <h2>Heading 2</h2>
+    <span>span 1</span>
+    <span>span 1</span> -->
+
+    <div>
+        Lorem ipsum dolor sit <span>Inline</span> amet consectetur adipisicing elit. Incidunt, itaque amet eaque perferendis distinctio rerum eius nulla, suscipit magni sequi sit architecto, officiis commodi veniam facilis modi maiores eum. <span>2nd</span>Possimus ab minima harum voluptas impedit recusandae provident similique, consequatur quas dolorem, tempore consectetur natus aliquid sunt. Omnis in nobis necessitatibus.
+    </div>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias ipsa illo nulla quasi in dolorem, obcaecati molestias facilis atque eum itaque deleniti. Quod doloremque veniam architecto impedit dolores voluptatem repellendus, animi nostrum beatae enim asperiores fugiat cumque ipsum exercitationem nam minima, vel maxime quia non aut rem! Odit, minima sapiente!
+    </p>
+
+
+    <div class="div div1"></div>
+    <div class="div div2"></div>
+    <div class="div div3"></div>
+  </body>
+</html>

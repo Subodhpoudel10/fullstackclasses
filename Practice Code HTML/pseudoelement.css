@@ -1,0 +1,76 @@
+/* pseudoelement.css */
+/* Pseudo-elements are used to style specified parts of an element. For example, ::first-letter can be used to change the style of the first letter of a paragraph. */
+
+/* ::first-letter pseudo-element is used to select the first letter of a block-level element. For example, to change the font size and color of the first letter of a paragraph, you would use the following CSS rule:
+p::first-letter {  
+  font-size: 24px;
+  color: red;
+} */
+
+/* ::first-line pseudo-element is used to select the first line of a block-level element. For example, to change the font size and color of the first line of a paragraph, you would use the following CSS rule:
+p::first-line {
+  font-size: 18px;
+  color: green;
+}
+*/
+/* ::before pseudo-element is used to insert content before an element. For example, to add an icon before a link, you would use the following CSS rule:
+a::before {
+  content: "🔗 ";
+  font-size: 12px;
+  color: gray;
+}
+*/
+
+/* ::after pseudo-element is used to insert content after an element. For example, to add a note after a link, you would use the following CSS rule:
+a::after {
+  content: " (external link)";
+  font-size: 12px;
+  color: gray;
+}
+*/
+
+/* ::selection pseudo-element is used to style the portion of an element that is selected by the user. For example, to change the background color and text color of selected text, you would use the following CSS rule:
+::selection {
+  background-color: yellow;
+  color: black;
+}   
+ */
+
+h1::first-letter {
+  font-size: 36px;
+  color: blue;
+  font-weight: bold;
+}
+
+p::first-line {
+  font-size: 18px;
+  color: green;
+  font-style: italic;
+}
+
+a::after {
+  content: " (external link)";
+  font-size: 12px;
+  color: gray;
+}
+
+a::before {
+  content: "🔗 ";
+  font-size: 12px;
+  color: gray;
+}
+a:hover::after {
+  content: " (click to visit)";
+  font-size: 12px;
+  color: gray;
+}
+p::selection {
+  background-color: Green;
+  color: black;
+}
+p::first-letter {
+  font-size: 24px;
+  color: red;
+  font-weight: bold;
+}
+
